@@ -2,6 +2,11 @@
 
 All notable changes per release. Versions follow [semver](https://semver.org).
 
+## v0.1.6, 2026-12-11
+
+- Raised the minimum Go version in `go.mod` from 1.26.11 to 1.26.12, which fixes the standard library vulnerabilities GO-2026-7049, GO-2026-7051 and GO-2026-7052 found by govulncheck.
+- The development image is now based on `golang:1.26.12-trixie`, pinned to the new image digest.
+
 ## v0.1.5, 2026-11-20
 
 - Raised the minimum Go version in `go.mod` from 1.26.10 to 1.26.11, which fixes the `net/http` vulnerability GO-2026-6859 found by govulncheck.
